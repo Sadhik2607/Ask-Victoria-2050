@@ -1,6 +1,8 @@
 # Ask Victoria 2050
 
-Built by Sadhik Ahamed Shaik Mohammed — Cloud & Security Engineer at Absolute Security, Victoria, BC.
+[Open the interactive map](https://sadhik.dev/ask-victoria/) · [Run the evaluation examples](https://sadhik.dev/ask-victoria/#eval) · [More work](https://sadhik.dev/#housing)
+
+Try the four-storey question, switch parcels and look at which source controls the answer. I built this to make it easier to check a claim about a specific lot against the city plan. The prototype uses rules and a fixed set of citations.
 
 Pick a parcel in Fernwood or James Bay, Victoria, and ask in plain English what can be built there. Every answer cites the exact section of the adopted Victoria 2050 Official Community Plan (Bylaw No. 25-045, adopted Oct 2, 2025), the zoning bylaw, or BC Bill 44 — and says when the answer is uncertain instead of guessing.
 
